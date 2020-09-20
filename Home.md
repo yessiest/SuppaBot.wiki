@@ -1,4 +1,4 @@
-**Suppa Bot** is a general purpose discord bot with customization features. Here you can find additional info on some of the advanced features of this bot.
+**Suppa Bot** is a general purpose discord bot with customizable features. Here you can find additional info on some of the advanced features of this bot.
 
 ## Notice
 
