@@ -52,10 +52,4 @@ task "@message" "/ban $user"
 Let's assume this task was created by an administrator.
 Even if the user that triggered this message doesn't have the permission to execute the ``ban`` command, it will still get executed because the task itself was created by a user that has permissions to execute this command.
 
-Remember the sudo warning:
-> We trust you have received the usual lecture from the local System
-> Administrator. It usually boils down to these three things:
-> 
->   #1) Respect the privacy of others. <br />
->   #2) Think before you type. <br />
->   #3) With great power comes great responsibility.
+Be aware of that, as it can introduce security loopholes on your server.
