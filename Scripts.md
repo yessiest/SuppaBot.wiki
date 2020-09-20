@@ -28,7 +28,7 @@ All of the commands are by default muted within the script, meaning that they ar
 
 There are some exceptions to this, to allow some form of output. These exceptions are the ``print`` command and the ``embed`` command.
 
-``print`` command works exactly the same as ``echo``, except it accumulates the output and then writes it as a single message. (see example above)
+``print`` command works exactly the same as ``echo``, but instead of directly writing messages, it accumulates the output and then writes it as a single message. (see example above)
 
 ``embed`` command works only with strings that contain an embed in a form of a JSON object. 
 
@@ -52,3 +52,20 @@ Note that semicolons should be escaped with a ``\`` before them.
 All permissions for the scripts are calculated from the permissions of the script's user.
 
 For example, ```/ban <id here>``` inside a script would only work if the user has the permission to ban someone.
+
+## Example scripts
+Here are some example scripts that show the functionality of the scripting system.
+
+Note: these will only work if all of the commands inside the script are loaded and if the prefix is set to ``/``.
+```
+@name = /dadmode;
+/alias Im "/echo Hi, ..., I'm dad!";
+/alias im "/echo Hi, ..., I'm dad!";
+/alias I'm "/echo Hi, ..., I'm dad!";
+```
+```
+@name = /undadmode;
+/unalias Im;
+/unalias im;
+/unalias I'm;
+```
