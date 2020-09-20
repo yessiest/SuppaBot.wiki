@@ -7,4 +7,5 @@ Do not enable them if you don't need them.
 
 ## Contents
 
-[Tasks](https://github.com/yessiest/SuppaBot/wiki/Tasks)
+- [Tasks](https://github.com/yessiest/SuppaBot/wiki/Tasks)
+- [Scripts](https://github.com/yessiest/SuppaBot/wiki/Scripts)
