@@ -3,7 +3,7 @@
 ## Notice
 
 Some of the features that this bot provides could be theoretically abused, if mistreated.
-Do not enable them if you don't need them, and remember the sudo warning.
+Do not enable them if you don't need them, and remember the ``sudo`` warning.
 
 ## Contents
 
