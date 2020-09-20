@@ -7,4 +7,4 @@ Do not enable them if you don't need them.
 
 ## Contents
 
-#TODO 
+[Tasks](https://github.com/yessiest/SuppaBot/wiki/Tasks)
