@@ -15,6 +15,9 @@ minute hour day month
 ```
 Hour, day and month can be replaced with ``*`` to specify that this task should run every hour / day / month.
 
+By default, the timezone is set to UTC+0. To change this, use the ``utc`` command. (see ``help utc`` for more instructions)
+
+
 ## Event format 
 The event format is as follows:
 ```
