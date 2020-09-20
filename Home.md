@@ -16,3 +16,4 @@ Do not enable them if you don't need them, and remember the ``sudo`` warning:
 
 - [Tasks](https://github.com/yessiest/SuppaBot/wiki/Tasks)
 - [Scripts](https://github.com/yessiest/SuppaBot/wiki/Scripts)
+- [Aliases](https://github.com/yessiest/SuppaBot/wiki/Aliases)
