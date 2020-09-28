@@ -15,5 +15,6 @@ Do not enable them if you don't need them, and remember the ``sudo`` warning:
 ## Contents
 
 - [Tasks](https://github.com/yessiest/SuppaBot/wiki/Tasks)
-- [Scripts](https://github.com/yessiest/SuppaBot/wiki/Scripts)
+- [Scripts](https://github.com/yessiest/SuppaBot/wiki/Scripts) (OUTDATED! The scripting system is currently being reworked)
 - [Aliases](https://github.com/yessiest/SuppaBot/wiki/Aliases)
+- [Embeds](https://github.com/yessiest/SuppaBot/wiki/Embeds)
