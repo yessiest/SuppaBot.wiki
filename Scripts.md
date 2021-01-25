@@ -1,3 +1,7 @@
+# Notice
+
+This page is **deprecated**. The script system proved to be rather useless in the face of its rather incomplete syntax model. 
+
 # Scripts 
 Scripts can be created with the "shell" plugin. They allow automating some tasks and binding more complex command sequences than the ones you can get with the ``alias`` command of the ``meta`` plugin.
 
